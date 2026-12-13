@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+reports/*.db
+reports/*.html
+reports/*.json
+reports/*.txt
+!reports/.gitkeep
